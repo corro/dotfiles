@@ -198,9 +198,8 @@ bar = bar.Bar(
         widget.GroupBox(highlight_method='block', urgent_border='555555', inactive='ffffff', disable_drag=True, fmt='{:.1}'),
         widget.Sep(),
         StaticTaskList(highlight_method='block', title_width_method='uniform', max_title_width=300, rounded=False, urgent_border='215578'),
-        # NB Systray is incompatible with Wayland, consider using StatusNotifier instead
-        # widget.StatusNotifier(),
         widget.Systray(icon_size=22),
+        widget.StatusNotifier(icon_size=22),
         widget.BatteryIcon(scale=1.2),
         widget.Clock(format='%a, %d.%m %H:%M'),
         widget.TextBox('⏻', fontsize=32, mouse_callbacks={
